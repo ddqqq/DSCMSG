@@ -2,7 +2,7 @@
 
 Dynamic Spatio-temporal Coupling–Multi-Scale Graph Network for Surface Ozone Estimation and Mapping in Beijing.
 
-DSCMSGNet integrates multi-source environmental predictors to estimate daily maximum 8-hour average surface ozone (MDA8 O₃) concentrations. This repository provides a reference implementation of the core model, comprising five components.
+DSCMSGNet integrates multi-source environmental predictors to estimate daily maximum 8-hour average surface ozone (MDA8 O₃) concentrations. This repository provides model, comprising five components.
 
 - **Multi-scale temporal encoder** — identifies dominant temporal periods through frequency-domain analysis and captures temporal dependencies using multi-head self-attention.
 - **Cross-scale interaction (CSI)** — enables bidirectional information exchange between adjacent temporal scales.
