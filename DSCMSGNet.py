@@ -1,4 +1,4 @@
-"""DSCMSGNet for daily MDA8 ozone estimation. Input [B,L,N,C], output [B,N]."""
+
 
 import math
 
