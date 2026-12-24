@@ -146,7 +146,7 @@ class DSCMSGNet(nn.Module):
         features = s1 + s2 + s3
         adjacency = self.dynamic_graph_learner(features[:, -1])
         fused = features + self.dynamic_conv(features, adjacency)
-        # Apply the MSGNet projection and temporal head independently at each node.
+    
         series = self.projection(fused).squeeze(-1).transpose(1, 2)
         prediction = self.seq2pred(series).squeeze(-1)
         return (prediction, adjacency) if return_graph else prediction
